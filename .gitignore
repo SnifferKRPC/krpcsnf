@@ -1,0 +1,54 @@
+# ROS / Catkin
+build/
+devel/
+install/
+logs/
+.catkin_tools/
+.catkin_workspace
+.ros/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.python-version
+
+# Local development configuration
+ty.toml
+pyrightconfig.json
+.env
+.env.*
+
+# Editors
+.vscode/
+.idea/
+.zed/
+*.swp
+*.swo
+*~
+
+# Simulation artifacts
+*.bag
+*.bag.active
+*.log
+
+# Submission archives
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# Operating system
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
