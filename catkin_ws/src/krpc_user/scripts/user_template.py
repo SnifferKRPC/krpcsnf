@@ -33,6 +33,8 @@ from platform_msgs.srv import (
     StopProcessingUserNodeResponse,
 )
 
+from catkin_ws.src.krpc_user.scripts.models import KRPCCheckpoint
+
 Position = Tuple[float, float, float]
 Quaternion = Tuple[float, float, float, float]
 
@@ -278,7 +280,7 @@ class UserTemplate:
                 result=StopProcessingUserNodeResponse.ERROR
             )
 
-    def __get_checkpoints(self) -> list[dict[str, Any]]:
+    def __get_checkpoints(self) -> list[KRPCCheckpoint]:
         """
         Returns formatted checkpoints from the KRPC API.
         """
